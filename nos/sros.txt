@@ -3,7 +3,7 @@
 configure {
     policy-options {
         community "downgrade" {
-            member "65535:TBD"  ## FIXME TBD IANA
+            member "65535:10"
         }
     }
     policy-statement "bgp-in" {

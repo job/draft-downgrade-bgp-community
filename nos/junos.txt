@@ -20,7 +20,7 @@ routing-options {
 }
 
 policy-options {
-   community downgrade members 65535:TBD;  ## FIXME TBD IANA
+   community downgrade members 65535:10;
    policy-statement ft-qppb {
        term qppb-le {
            from community downgrade;
