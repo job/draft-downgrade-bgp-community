@@ -1,7 +1,7 @@
 <CODE BEGINS>
 
 community-set downgrade
-  65535:TBD  ## FIXME TBD IANA
+  65535:10
 end-set
 !
 route-policy qppb-v4
